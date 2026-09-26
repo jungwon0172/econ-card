@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F1B2D">
+<title>카드뉴스 만들기 — econ.card</title>
+<meta name="description" content="여러 템플릿을 순서대로 이어 붙여 인스타 스토리처럼 카드뉴스 한 세트를 만들고 이미지로 내려받으세요.">
+<link rel="canonical" href="https://DOMAIN/builder/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="카드뉴스 만들기 — econ.card">
+<meta property="og:description" content="여러 템플릿을 순서대로 이어 붙여 인스타 스토리처럼 카드뉴스 한 세트를 만들고 이미지로 내려받으세요.">
+<meta property="og:locale" content="ko_KR">
+
+<meta name="naver-site-verification" content="fab7c5e977aac54c2e686fab3e1cc92dcb942e84">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">econ</span><span class="brand-mark brand-mark--accent">.card</span>
+    </a>
+    <nav class="main-nav">
+      <a href="../index.html">템플릿</a>
+      <a href="../builder/index.html">카드뉴스 만들기</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap builder-wrap">
+  <div class="builder-intro">
+    <p class="hero-eyebrow">인스타 스토리처럼</p>
+    <h1 class="detail-title">여러 장짜리 카드뉴스 만들기</h1>
+    <p class="detail-summary">템플릿을 순서대로 추가해서 카드뉴스 한 세트를 만드세요. 화면을 넘겨가며 확인하고, 완성되면 이미지 전체를 한 번에 내려받을 수 있어요.</p>
+  </div>
+
+  <div class="builder-layout">
+    <aside class="builder-sidebar">
+      <h2>템플릿 추가</h2>
+      <div class="picker-grid" id="templatePicker"></div>
+
+      <h2 class="slide-list-heading">슬라이드 순서 <span id="slideCount">(0장)</span></h2>
+      <div id="slideList" class="slide-list-mini"></div>
+    </aside>
+
+    <section class="story-col">
+      <div class="story-frame" id="storyFrame" style="--cat-color:#B8934A">
+        <div class="story-progress" id="storyProgress"></div>
+        <canvas id="storyCanvas" width="1080" height="1350"></canvas>
+        <div class="story-empty" id="storyEmpty">왼쪽에서 템플릿을 추가하면<br>여기에 미리보기가 나타나요</div>
+        <button class="nav-zone nav-zone--prev" id="prevBtn" aria-label="이전 슬라이드"></button>
+        <button class="nav-zone nav-zone--next" id="nextBtn" aria-label="다음 슬라이드"></button>
+      </div>
+      <button class="btn btn--gold btn--wide" id="downloadAllBtn" disabled>전체 이미지 ZIP으로 다운로드</button>
+      <p class="canvas-hint">← → 방향키 또는 화면 좌우 탭으로 슬라이드를 넘겨보세요</p>
+      <div class="ad-slot">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-2557338953436433"
+       data-ad-slot="5555555555"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+    </section>
+
+    <section class="slide-edit-col" id="slideEditCol">
+      <p class="empty-note">슬라이드를 추가하거나 선택하면 여기서 내용을 편집할 수 있어요.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">econ.card — 경제 카드뉴스, 템플릿에 채우기만 하면 끝</div>
+    <nav class="footer-nav">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+    <div class="footer-copy">&copy; 2026 econ.card. All rights reserved.</div>
+  </div>
+</footer>
+<div id="cookie-banner" class="cookie-banner">
+  <p>이 사이트는 Google을 포함한 광고 파트너의 쿠키를 사용해 맞춤 광고를 제공합니다. 계속 이용하시면 쿠키 사용에 동의하는 것으로 간주됩니다. 자세한 내용은 <a href="../privacy.html">개인정보처리방침</a>에서 확인하세요.</p>
+  <button id="cookie-accept" type="button">확인했어요</button>
+</div>
+<script src="../assets/script.js"></script>
+<script>
+window.__BUILDER__ = {"templates": [{"slug": "cover-headline", "code": "ECN-01", "title": "헤드라인 표지", "kind": "cover", "catColor": "#C1453D", "moodLabel": "임팩트형", "fields": [{"key": "eyebrow", "label": "카테고리 표시", "type": "text", "default": "금리"}, {"key": "headline", "label": "헤드라인 (줄바꿈은 Enter)", "type": "textarea", "default": "기준금리,\n이번엔 어떻게 될까"}, {"key": "sub", "label": "부제목", "type": "text", "default": "다음 금통위 전 알아야 할 3가지"}]}, {"slug": "stat-highlight", "code": "ECN-02", "title": "숫자 강조", "kind": "stat", "catColor": "#B8934A", "moodLabel": "데이터형", "fields": [{"key": "stat", "label": "숫자/수치", "type": "text", "default": "3.50%"}, {"key": "label", "label": "수치 설명", "type": "text", "default": "기준금리"}, {"key": "direction", "label": "방향", "type": "select", "options": ["up", "down", "flat"], "default": "flat"}, {"key": "body", "label": "짧은 설명", "type": "textarea", "default": "3회 연속 동결, 시장 예상과 일치했습니다."}]}, {"slug": "list-points", "code": "ECN-03", "title": "포인트 나열", "kind": "list", "catColor": "#1B7A5C", "moodLabel": "설명형", "fields": [{"key": "title", "label": "제목", "type": "text", "default": "이번 발표 핵심 포인트"}, {"key": "item1", "label": "포인트 1", "type": "text", "default": "물가 상승률 둔화 여부"}, {"key": "item2", "label": "포인트 2", "type": "text", "default": "수출 경기와 성장률 눈높이"}, {"key": "item3", "label": "포인트 3", "type": "text", "default": "가계부채·부동산 시장 부담"}]}, {"slug": "compare-vs", "code": "ECN-04", "title": "두 항목 비교", "kind": "compare", "catColor": "#1B7A5C", "moodLabel": "설명형", "fields": [{"key": "title", "label": "제목", "type": "text", "default": "인하 vs 동결"}, {"key": "label_a", "label": "왼쪽 이름", "type": "text", "default": "인하 시"}, {"key": "value_a", "label": "왼쪽 설명", "type": "textarea", "default": "경기 부양, 원화 약세 압력"}, {"key": "label_b", "label": "오른쪽 이름", "type": "text", "default": "동결 시"}, {"key": "value_b", "label": "오른쪽 설명", "type": "textarea", "default": "물가 안정 우선, 환율 방어"}]}, {"slug": "pull-quote", "code": "ECN-05", "title": "인용문 강조", "kind": "quote", "catColor": "#C1453D", "moodLabel": "임팩트형", "fields": [{"key": "quote", "label": "인용문", "type": "textarea", "default": "지금은 속도보다 방향이 중요한 시점입니다."}, {"key": "attribution", "label": "출처/화자", "type": "text", "default": "한국은행 총재"}]}, {"slug": "closing-summary", "code": "ECN-06", "title": "마무리 정리", "kind": "closing", "catColor": "#C1453D", "moodLabel": "임팩트형", "fields": [{"key": "headline", "label": "마무리 헤드라인", "type": "text", "default": "결론적으로,"}, {"key": "body", "label": "결론 요약", "type": "textarea", "default": "다음 금통위는 10월로, 물가 지표를 먼저 확인해야 합니다."}, {"key": "cta", "label": "버튼 문구 (선택)", "type": "text", "default": "원문 보기"}]}, {"slug": "ticker-snapshot", "code": "ECN-07", "title": "지표 스냅샷", "kind": "ticker", "catColor": "#B8934A", "moodLabel": "데이터형", "fields": [{"key": "title", "label": "제목", "type": "text", "default": "오늘의 지표"}, {"key": "row1_label", "label": "지표 1 이름", "type": "text", "default": "코스피"}, {"key": "row1_value", "label": "지표 1 값", "type": "text", "default": "2,680.5"}, {"key": "row1_delta", "label": "지표 1 등락", "type": "text", "default": "+0.8%"}, {"key": "row2_label", "label": "지표 2 이름", "type": "text", "default": "원/달러"}, {"key": "row2_value", "label": "지표 2 값", "type": "text", "default": "1,362.0"}, {"key": "row2_delta", "label": "지표 2 등락", "type": "text", "default": "-0.3%"}, {"key": "row3_label", "label": "지표 3 이름", "type": "text", "default": "나스닥"}, {"key": "row3_value", "label": "지표 3 값", "type": "text", "default": "18,240"}, {"key": "row3_delta", "label": "지표 3 등락", "type": "text", "default": "+1.1%"}]}, {"slug": "timeline-3step", "code": "ECN-08", "title": "3단계 타임라인", "kind": "timeline", "catColor": "#1B7A5C", "moodLabel": "설명형", "fields": [{"key": "title", "label": "제목", "type": "text", "default": "이번 결정까지의 흐름"}, {"key": "step1_label", "label": "1단계 시점", "type": "text", "default": "8월"}, {"key": "step1_body", "label": "1단계 내용", "type": "text", "default": "물가 상승률 둔화 확인"}, {"key": "step2_label", "label": "2단계 시점", "type": "text", "default": "9월"}, {"key": "step2_body", "label": "2단계 내용", "type": "text", "default": "금통위 사전 논의"}, {"key": "step3_label", "label": "3단계 시점", "type": "text", "default": "10월"}, {"key": "step3_body", "label": "3단계 내용", "type": "text", "default": "기준금리 인하 결정"}]}]};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="../assets/renderers.js"></script>
+<script src="../assets/builder.js"></script>
+</body>
+</html>

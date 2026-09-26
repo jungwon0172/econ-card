@@ -4,12 +4,12 @@
   var banner = document.getElementById("cookie-banner");
   if (banner) {
     try {
-      if (!localStorage.getItem(KEY)) banner.hidden = false;
-    } catch (e) { banner.hidden = false; }
+      if (!localStorage.getItem(KEY)) banner.classList.add("is-visible");
+    } catch (e) { banner.classList.add("is-visible"); }
     var btn = document.getElementById("cookie-accept");
     if (btn) {
       btn.addEventListener("click", function () {
-        banner.hidden = true;
+        banner.classList.remove("is-visible");
         try { localStorage.setItem(KEY, "1"); } catch (e) {}
       });
     }
