@@ -1,0 +1,91 @@
+# econ.card
+
+> 경제 카드뉴스 템플릿 53종을 브라우저에서 바로 편집(문구·테마·글꼴·강조색·배경 사진)하고 PNG·ZIP으로 내려받는 무료 한국어 서비스. 금리·환율·주식·부동산·고용 주제를 지원하며, 인스타그램 피드(1080×1350, 4:5)와 스토리(1080×1920, 9:16) 비율을 제공한다. 가입이 필요 없고 입력한 내용은 서버로 전송되지 않는다.
+
+## 핵심 페이지
+
+- [템플릿 갤러리](https://DOMAIN/index.html): 스타일·주제·비율별로 53종 템플릿을 고를 수 있다.
+- [카드뉴스 만들기](https://DOMAIN/builder/index.html): 템플릿을 순서대로 이어 붙여 여러 장짜리 카드뉴스를 만들고 ZIP으로 받는다.
+- [가이드 모음](https://DOMAIN/articles/index.html): 경제 카드뉴스 제작 요령 5편.
+- [소개](https://DOMAIN/about.html) · [문의](https://DOMAIN/contact.html) · [개인정보처리방침](https://DOMAIN/privacy.html) · [이용약관](https://DOMAIN/terms.html)
+
+## 가이드
+
+- [경제 카드뉴스 잘 만드는 5가지 원칙](https://DOMAIN/articles/economy-cardnews-5-rules/index.html): 한 장에 한 메시지, 숫자는 크게, 출처는 마지막에. 읽히는 경제 카드뉴스의 기본기를 정리했습니다.
+- [인스타그램 카드뉴스 크기 가이드: 4:5와 9:16](https://DOMAIN/articles/instagram-cardnews-size-guide/index.html): 피드용 카드와 스토리용 이미지의 권장 비율과 글자 배치 요령을 정리했습니다.
+- [경제 지표 카드뉴스 만들 때 확인할 체크리스트](https://DOMAIN/articles/indicator-cardnews-checklist/index.html): 기준일, 단위, 비교 기준, 등락 색상까지. 숫자가 들어가는 카드뉴스에서 실수하기 쉬운 부분을 모았습니다.
+- [어려운 경제 용어를 카드뉴스로 쉽게 풀어 쓰는 법](https://DOMAIN/articles/explain-economic-terms-easily/index.html): 정의 한 줄, 생활 속 영향 한 줄, 비교 한 장. 용어 설명 카드뉴스의 기본 구조를 소개합니다.
+- [카드뉴스 7장 구성 공식: 표지부터 마무리까지](https://DOMAIN/articles/cardnews-structure-7-slides/index.html): 표지 → 핵심 숫자 → 배경 → 영향 → 비교 → 전망 → 마무리. 장면별로 어떤 템플릿을 쓰면 좋은지 정리했습니다.
+
+## 템플릿
+
+### 데이터형 — 숫자와 지표를 강조하는 스타일
+
+- [기준금리 숫자 강조](https://DOMAIN/templates/stat-rate/index.html) (ECN-01, 금리, 카드 4:5): 금리 결정 결과를 큰 숫자 하나로 보여주는 템플릿입니다.
+- [환율 숫자 강조](https://DOMAIN/templates/stat-fx/index.html) (ECN-02, 환율, 카드 4:5): 원/달러 환율을 큰 숫자로 보여주는 템플릿입니다.
+- [코스피 숫자 강조](https://DOMAIN/templates/stat-kospi/index.html) (ECN-03, 주식, 카드 4:5): 코스피 지수와 등락을 한 장에 담는 템플릿입니다.
+- [아파트값 변동 강조](https://DOMAIN/templates/stat-housing/index.html) (ECN-04, 부동산, 카드 4:5): 주간 매매가 변동률을 강조하는 템플릿입니다.
+- [실업률 숫자 강조](https://DOMAIN/templates/stat-jobs/index.html) (ECN-05, 고용, 카드 4:5): 고용 지표를 큰 숫자로 보여주는 템플릿입니다.
+- [증시 마감 지표판](https://DOMAIN/templates/ticker-market/index.html) (ECN-06, 주식, 카드 4:5): 주요 지수 3개를 티커처럼 정리하는 템플릿입니다.
+- [금리·채권 지표판](https://DOMAIN/templates/ticker-rates/index.html) (ECN-07, 금리, 카드 4:5): 기준금리와 국채 금리를 한 장에 모읍니다.
+- [환율 지표판](https://DOMAIN/templates/ticker-fx/index.html) (ECN-08, 환율, 카드 4:5): 달러·엔·유로 환율을 한 번에 보여줍니다.
+- [오늘의 숫자 (라이트)](https://DOMAIN/templates/stat-cpi-paper/index.html) (ECN-09, 종합, 카드 4:5): 밝은 배경에서 숫자 하나를 강조하는 템플릿입니다.
+- [주간 지표 요약 (라이트)](https://DOMAIN/templates/ticker-week-paper/index.html) (ECN-10, 종합, 카드 4:5): 한 주의 핵심 지표를 밝은 톤으로 정리합니다.
+- [분기별 막대그래프](https://DOMAIN/templates/bar-growth/index.html) (ECN-11, 종합, 카드 4:5): 분기·월별 수치를 막대로 비교하는 템플릿입니다.
+- [업종별 증감 막대그래프](https://DOMAIN/templates/bar-export/index.html) (ECN-12, 주식, 카드 4:5): 업종·종목별 증감률을 막대로 비교합니다.
+- [금리 추이 막대그래프 (라이트)](https://DOMAIN/templates/bar-rate-paper/index.html) (ECN-13, 금리, 카드 4:5): 금리 수준의 변화를 밝은 톤의 막대로 보여줍니다.
+- [도넛 비율 강조](https://DOMAIN/templates/donut-share/index.html) (ECN-14, 금리, 카드 4:5): 전체 중 일부의 비율을 도넛 차트로 보여줍니다.
+- [도넛 비율 (웜 샌드)](https://DOMAIN/templates/donut-sand/index.html) (ECN-15, 부동산, 카드 4:5): 따뜻한 톤으로 비율을 보여주는 도넛 템플릿입니다.
+- [실적 핵심 지표 4칸](https://DOMAIN/templates/kpi-earnings/index.html) (ECN-16, 주식, 카드 4:5): 핵심 지표 네 가지를 칸으로 나눠 보여줍니다.
+- [거시지표 4칸 (웜 샌드)](https://DOMAIN/templates/kpi-macro-sand/index.html) (ECN-17, 종합, 카드 4:5): 물가·고용·수출 같은 거시지표를 4칸에 담습니다.
+- [아침 브리핑 스토리 (9:16)](https://DOMAIN/templates/story-ticker/index.html) (ECN-18, 종합, 스토리 9:16): 인스타 스토리 비율의 지표 브리핑 템플릿입니다.
+
+### 설명형 — 흐름과 비교를 정리해 보여주는 스타일
+
+- [기사 핵심 3줄](https://DOMAIN/templates/list-keypoints/index.html) (ECN-19, 종합, 카드 4:5): 기사 하나를 핵심 3줄로 정리하는 템플릿입니다.
+- [이번 주 체크리스트 (라이트)](https://DOMAIN/templates/list-checklist/index.html) (ECN-20, 종합, 카드 4:5): 이번 주 확인할 일정·지표를 체크리스트로 보여줍니다.
+- [금리 변화의 영향 3가지](https://DOMAIN/templates/list-impact/index.html) (ECN-21, 금리, 카드 4:5): 금리 변화가 생활에 미치는 영향을 세 가지로 정리합니다.
+- [인하 vs 동결](https://DOMAIN/templates/compare-rate/index.html) (ECN-22, 금리, 카드 4:5): 두 가지 시나리오를 나란히 비교합니다.
+- [지난달 vs 이번 달 (라이트)](https://DOMAIN/templates/compare-month/index.html) (ECN-23, 종합, 카드 4:5): 기간 비교를 밝은 톤으로 정리합니다.
+- [달러 강세 vs 약세](https://DOMAIN/templates/compare-dollar/index.html) (ECN-24, 환율, 카드 4:5): 달러 강세와 약세의 영향을 비교합니다.
+- [매수 vs 관망](https://DOMAIN/templates/compare-buy/index.html) (ECN-25, 부동산, 카드 4:5): 매수와 관망의 입장을 비교합니다.
+- [정책 결정 흐름](https://DOMAIN/templates/timeline-policy/index.html) (ECN-26, 금리, 카드 4:5): 정책이 결정되기까지의 흐름을 3단계로 보여줍니다.
+- [이번 주 일정 (라이트)](https://DOMAIN/templates/timeline-week-paper/index.html) (ECN-27, 종합, 카드 4:5): 한 주의 주요 일정을 시간 순서로 정리합니다.
+- [실적 발표 일정](https://DOMAIN/templates/timeline-earnings/index.html) (ECN-28, 주식, 카드 4:5): 실적 시즌 일정을 3단계로 정리합니다.
+- [경제 용어: 기준금리](https://DOMAIN/templates/term-rate/index.html) (ECN-29, 금리, 카드 4:5): 경제 용어를 뜻과 예시로 풀어주는 카드입니다.
+- [경제 용어: 환율](https://DOMAIN/templates/term-fx/index.html) (ECN-30, 환율, 카드 4:5): 환율의 뜻을 쉬운 예시로 풀어주는 카드입니다.
+- [경제 용어: 인플레이션 (라이트)](https://DOMAIN/templates/term-inflation/index.html) (ECN-31, 종합, 카드 4:5): 물가 관련 용어를 밝은 톤으로 풀어줍니다.
+- [경제 용어: GDP (웜 샌드)](https://DOMAIN/templates/term-gdp/index.html) (ECN-32, 종합, 카드 4:5): GDP의 의미를 간단히 풀어주는 카드입니다.
+- [경제 용어: 공매도](https://DOMAIN/templates/term-short/index.html) (ECN-33, 주식, 카드 4:5): 공매도의 개념을 풀어주는 카드입니다.
+- [경제 용어: 전세](https://DOMAIN/templates/term-jeonse/index.html) (ECN-34, 부동산, 카드 4:5): 한국의 전세 제도를 풀어주는 카드입니다.
+- [오늘의 흐름 스토리 (9:16)](https://DOMAIN/templates/story-timeline/index.html) (ECN-35, 종합, 스토리 9:16): 인스타 스토리 비율의 흐름 정리 템플릿입니다.
+- [용어 풀이 스토리 (9:16)](https://DOMAIN/templates/story-term/index.html) (ECN-36, 종합, 스토리 9:16): 스토리 비율의 경제 용어 풀이 카드입니다.
+
+### 임팩트형 — 한 문장을 강하게 전달하는 스타일
+
+- [금리 표지](https://DOMAIN/templates/cover-rate/index.html) (ECN-37, 금리, 카드 4:5): 금리 이슈 카드뉴스의 첫 장 표지입니다.
+- [환율 표지](https://DOMAIN/templates/cover-fx/index.html) (ECN-38, 환율, 카드 4:5): 환율 이슈 카드뉴스의 첫 장 표지입니다.
+- [증시 표지](https://DOMAIN/templates/cover-stock/index.html) (ECN-39, 주식, 카드 4:5): 증시 이슈 카드뉴스의 첫 장 표지입니다.
+- [부동산 표지 (라이트)](https://DOMAIN/templates/cover-housing/index.html) (ECN-40, 부동산, 카드 4:5): 부동산 이슈 카드뉴스의 밝은 표지입니다.
+- [고용 표지](https://DOMAIN/templates/cover-jobs/index.html) (ECN-41, 고용, 카드 4:5): 고용 이슈 카드뉴스의 첫 장 표지입니다.
+- [한 줄 인사이트](https://DOMAIN/templates/quote-insight/index.html) (ECN-42, 종합, 카드 4:5): 핵심 문장 하나를 크게 보여줍니다.
+- [전문가 발언 인용 (라이트)](https://DOMAIN/templates/quote-expert/index.html) (ECN-43, 종합, 카드 4:5): 발언 인용을 밝은 톤으로 보여줍니다.
+- [결론 정리](https://DOMAIN/templates/closing-summary/index.html) (ECN-44, 종합, 카드 4:5): 카드뉴스 마지막 장으로 쓰는 결론 템플릿입니다.
+- [다음 일정 안내](https://DOMAIN/templates/closing-next/index.html) (ECN-45, 종합, 카드 4:5): 다음에 확인할 일정을 안내하는 마무리 카드입니다.
+- [독자에게 묻기 (라이트)](https://DOMAIN/templates/closing-question/index.html) (ECN-46, 종합, 카드 4:5): 질문으로 마무리해 댓글을 유도하는 카드입니다.
+- [뉴스 헤드라인: 속보](https://DOMAIN/templates/headline-breaking/index.html) (ECN-47, 종합, 카드 4:5): 뉴스 속보 스타일의 헤드라인 카드입니다.
+- [뉴스 헤드라인: 금리](https://DOMAIN/templates/headline-rate/index.html) (ECN-48, 금리, 카드 4:5): 금리 이슈를 뉴스 헤드라인으로 전하는 카드입니다.
+- [뉴스 헤드라인: 환율 (웜 샌드)](https://DOMAIN/templates/headline-fx/index.html) (ECN-49, 환율, 카드 4:5): 환율 이슈를 밝고 따뜻한 톤으로 전합니다.
+- [뉴스 헤드라인: 증시](https://DOMAIN/templates/headline-stock/index.html) (ECN-50, 주식, 카드 4:5): 증시 이슈를 헤드라인으로 전하는 카드입니다.
+- [뉴스 헤드라인: 부동산](https://DOMAIN/templates/headline-housing/index.html) (ECN-51, 부동산, 카드 4:5): 부동산 이슈를 헤드라인으로 전하는 카드입니다.
+- [표지 스토리 (9:16)](https://DOMAIN/templates/story-cover/index.html) (ECN-52, 종합, 스토리 9:16): 인스타 스토리 비율의 표지 템플릿입니다.
+- [오늘의 이슈 스토리 (9:16)](https://DOMAIN/templates/story-headline/index.html) (ECN-53, 종합, 스토리 9:16): 스토리 비율의 뉴스 헤드라인 카드입니다.
+
+## 이용 정보
+
+- 이용료: 무료, 가입 불필요
+- 저장 형식: PNG (카드 1080×1350, 스토리 1080×1920)
+- 상업적 이용: 가능 (입력한 수치·출처의 정확성은 사용자가 확인해야 함)
+- 템플릿의 기본 문구와 숫자는 모두 예시이며 실제 통계가 아니다.
+- 최종 수정: 2026-11-02
+- 문의: yjw2172@naver.com
