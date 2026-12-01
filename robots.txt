@@ -32,4 +32,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://DOMAIN/sitemap.xml
+Sitemap: https://econ-card.vercel.app/sitemap.xml
